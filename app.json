@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "MedControlApp",
+    "slug": "medcontrolapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.tuempresa.medcontrolapp",
+      "permissions": [
+        "SCHEDULE_EXACT_ALARM",
+        "RECEIVE_BOOT_COMPLETED",
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tuempresa.medcontrolapp"
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-sqlite"
+    ]
+  }
+}
